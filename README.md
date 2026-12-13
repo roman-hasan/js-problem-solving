@@ -1,6 +1,6 @@
 # JavaScript Problem Solving
 
-Hands-on JavaScript practice focused on writing code, solving practical problems, and improving programming skills through experience.
+Working with JavaScript to understand programming concepts, solve practical problems, and build effective solutions.
 
 ## Contents
 
