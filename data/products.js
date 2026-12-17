@@ -1,4 +1,4 @@
-const products = [
+export const products = [
   {
     id: 101,
     name: "MacBook Pro 14",
